@@ -29,4 +29,9 @@ func main() {
 	var website = "learncodeline.in"
 	fmt.Println(website)
 
+	// no var style
+
+	numberofUser := 300000
+	fmt.Println((numberofUser))
+
 }
