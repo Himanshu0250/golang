@@ -39,4 +39,8 @@ func main() {
 	fmt.Println(LoginToken)
 	fmt.Printf("varibale is of type: %T \n", LoginToken)
 
+
+	welcome := "welcome to user input"
+	
+
 }
