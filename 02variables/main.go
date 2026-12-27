@@ -11,4 +11,8 @@ func main() {
 	fmt.Println(isLoggedIn)
 	fmt.Printf("varibale is of type: %T \n", isLoggedIn)
 
+	var smallVal uint8 = 255
+	fmt.Println(smallVal)
+	fmt.Printf("varibale is of type: %T \n", smallVal)
+
 }
