@@ -2,6 +2,8 @@ package main
 
 import "fmt"
 
+const LoginToken string = "ghabbhhjd" // public
+
 func main() {
 	var username string = "Himanshu"
 	fmt.Println(username)
