@@ -1,6 +1,10 @@
 package main
 
-import "fmt"
+import (
+	"bufio"
+	"fmt"
+	"os"
+)
 
 const LoginToken string = "ghabbhhjd" // public
 
@@ -39,8 +43,14 @@ func main() {
 	fmt.Println(LoginToken)
 	fmt.Printf("varibale is of type: %T \n", LoginToken)
 
-
 	welcome := "welcome to user input"
+	fmt.Println(welcome)
+
+	reader := bufio.NewReader(os.Stdin)
+	fmt.Println("Enter the rating for our pizza:")
+
+	// comma ok // err ok
+
 	
 
 }
