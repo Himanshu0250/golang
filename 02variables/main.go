@@ -24,4 +24,9 @@ func main() {
 	fmt.Println(anotherVariable)
 	fmt.Printf("varibale is of type: %T \n", anotherVariable)
 
+	// implicit type
+
+	var website = "learncodeline.in"
+	fmt.Println(website)
+
 }
