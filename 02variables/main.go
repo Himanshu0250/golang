@@ -51,6 +51,8 @@ func main() {
 
 	// comma ok // err ok
 
-	
+	input, _ := reader.ReadString('\n')
+	fmt.Println("Thanks for rating, ", input)
+	fmt.Printf("type of rating is, ", input)
 
 }
