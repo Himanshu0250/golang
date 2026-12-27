@@ -15,4 +15,8 @@ func main() {
 	fmt.Println(smallVal)
 	fmt.Printf("varibale is of type: %T \n", smallVal)
 
+	var smallFloat float32 = 255
+	fmt.Println(smallFloat)
+	fmt.Printf("varibale is of type: %T \n", smallFloat)
+
 }
