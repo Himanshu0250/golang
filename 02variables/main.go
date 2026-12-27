@@ -36,4 +36,7 @@ func main() {
 	numberofUser := 300000
 	fmt.Println((numberofUser))
 
+	fmt.Println(LoginToken)
+	fmt.Printf("varibale is of type: %T \n", LoginToken)
+
 }
