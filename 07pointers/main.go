@@ -14,4 +14,7 @@ func main() {
 
 	fmt.Println("value of the pointer is ", ptr)
 	fmt.Println("value of the pointer is ", *ptr)
+
+	*ptr = *ptr + 2
+	fmt.Println("New value is: ", myNumber)
 }
