@@ -55,4 +55,6 @@ func main() {
 	fmt.Println("Thanks for rating, ", input)
 	fmt.Printf("type of rating is, ", input)
 
+	
+
 }
