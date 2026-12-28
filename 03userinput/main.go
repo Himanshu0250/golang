@@ -1,5 +1,10 @@
 package userinput
 
+import (
+	"bufio"
+	"fmt"
+	"os"
+)
 func main() {
 
 welcome := "welcome to user input"
