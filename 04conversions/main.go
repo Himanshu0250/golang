@@ -17,4 +17,6 @@ func main() {
 	input, _ := reader.ReadString('\n')
 
 	fmt.Println("thank for rating, ", input)
+
+	numRating, err = strconv.ParseFloat(input, 64)
 }
