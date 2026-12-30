@@ -10,6 +10,10 @@ func main() {
 
 	if loginCount < 10 {
 		result = "regular result"
+	} else if loginCount > 10 {
+		result = "Watch out"
+	} else {
+		result = "exactly 10 login count"
 	}
 
 	fmt.Println(result)
