@@ -29,3 +29,4 @@ func main() {
 	} else {
 		fmt.Println("Num is NOT less than 10")
 	}
+}
