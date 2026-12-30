@@ -10,6 +10,7 @@ func main() {
 	languages["JS"] = "Javascript"
 	languages["RB"] = "Ruby"
 	languages["PY"] = "Python"
+	languages["C"] = "C"
 
 	fmt.Println("List of all languages: ", languages)
 	fmt.Println("JS shorts for: ", languages["JS"])
