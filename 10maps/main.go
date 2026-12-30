@@ -1,1 +1,5 @@
 package maps
+
+func main() {
+
+}
