@@ -53,8 +53,6 @@ func main() {
 
 //controllers - file
 
-// serve home route
-
 func serveHome(w http.ResponseWriter, r *http.Request) {
 	w.Write([]byte("<h1>Welcome to API by LearnCodeOnline</h1>"))
 }
