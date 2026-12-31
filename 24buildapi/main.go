@@ -122,7 +122,6 @@ func updateOneCourse(w http.ResponseWriter, r *http.Request) {
 	fmt.Println("Update one course")
 	w.Header().Set("Content-Type", "applicatioan/json")
 
-	// first - grab id from req
 	params := mux.Vars(r)
 
 	// loop, id, remove, add with my ID
