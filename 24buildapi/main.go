@@ -147,8 +147,6 @@ func deleteOneCourse(w http.ResponseWriter, r *http.Request) {
 
 	params := mux.Vars(r)
 
-	//loop, id, remove (index, index+1)
-
 	for index, course := range courses {
 		if course.CourseId == params["id"] {
 			courses = append(courses[:index], courses[index+1:]...)
