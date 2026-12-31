@@ -6,13 +6,13 @@ func main() {
 	fmt.Println("Structs in golang")
 	// no inheritance in golang; No super or parent
 
-	hitesh := User{"Hitesh", "hitesh@go.dev", true, 16}
-	fmt.Println(hitesh)
-	fmt.Printf("hitesh details are: %+v\n", hitesh)
-	fmt.Printf("Name is %v and email is %v.\n", hitesh.Name, hitesh.Email)
-	hitesh.GetStatus()
-	hitesh.NewMail()
-	fmt.Printf("Name is %v and email is %v.\n", hitesh.Name, hitesh.Email)
+	himanshu := User{"Himanshu", "himanshu@go.dev", true, 16}
+	fmt.Println(himanshu)
+	fmt.Printf("himanshu details are: %+v\n", himanshu)
+	fmt.Printf("Name is %v and email is %v.\n", himanshu.Name, himanshu.Email)
+	himanshu.GetStatus()
+	himanshu.NewMail()
+	fmt.Printf("Name is %v and email is %v.\n", himanshu.Name, himanshu.Email)
 
 }
 
