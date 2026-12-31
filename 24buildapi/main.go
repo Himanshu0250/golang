@@ -107,9 +107,6 @@ func createOneCourse(w http.ResponseWriter, r *http.Request) {
 	//TODO: check only if title is duplicate
 	// loop, title matches with course.coursename, JSON
 
-	// generate unique id, string
-	// append course into courses
-
 	rand.Seed(time.Now().UnixNano())
 	course.CourseId = strconv.Itoa(rand.Intn(100))
 	courses = append(courses, course)
