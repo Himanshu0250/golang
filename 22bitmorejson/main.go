@@ -18,8 +18,11 @@ func main() {
 }
 
 func EncodeJson() {
-	lcoCourse := []course{
-		{"ReactJS Botcamp", 299, }
+
+	lcoCourses := []course{
+		{"ReactJS Bootcamp", 299, "LearnCodeOnline.in", "abc123", []string{"web-dev", "js"}},
+		{"MERN Bootcamp", 199, "LearnCodeOnline.in", "bcd123", []string{"full-stack", "js"}},
+		{"Angular Bootcamp", 299, "LearnCodeOnline.in", "hit123", nil},
 	}
 
 }
