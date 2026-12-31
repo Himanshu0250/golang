@@ -124,8 +124,6 @@ func updateOneCourse(w http.ResponseWriter, r *http.Request) {
 
 	params := mux.Vars(r)
 
-	// loop, id, remove, add with my ID
-
 	for index, course := range courses {
 		if course.CourseId == params["id"] {
 			courses = append(courses[:index], courses[index+1:]...)
