@@ -3,6 +3,7 @@ package files
 import (
 	"fmt"
 	"io"
+	"io/ioutil"
 	"os"
 )
 
@@ -18,4 +19,9 @@ func main() {
 
 	fmt.Println("length is: ", length)
 	defer file.Close()
+}
+
+
+func readFile(filename string){
+	databyte, err := ioutil.ReadFile(filename)
 }
