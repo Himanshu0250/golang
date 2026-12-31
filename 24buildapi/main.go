@@ -72,7 +72,6 @@ func getOneCourse(w http.ResponseWriter, r *http.Request) {
 	// grab id from request
 	params := mux.Vars(r)
 
-	// loop through courses, find matching id and return the response
 	for _, course := range courses {
 		if course.CourseId == params["id"] {
 			json.NewEncoder(w).Encode(course)
