@@ -19,7 +19,6 @@ const connectionString = "mongodb+srv://learncodeonline:hitesh@cluster0.humov.mo
 const dbName = "netflix"
 const colName = "watchlist"
 
-// MOST IMPORTANT
 var collection *mongo.Collection
 
 func init() {
