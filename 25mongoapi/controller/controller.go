@@ -22,8 +22,6 @@ const colName = "watchlist"
 // MOST IMPORTANT
 var collection *mongo.Collection
 
-// connect with monogoDB
-
 func init() {
 	//client option
 	clientOption := options.Client().ApplyURI(connectionString)
