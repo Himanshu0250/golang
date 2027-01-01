@@ -26,7 +26,6 @@ func init() {
 	//client option
 	clientOption := options.Client().ApplyURI(connectionString)
 
-	//connect to mongodb
 	client, err := mongo.Connect(context.TODO(), clientOption)
 
 	if err != nil {
