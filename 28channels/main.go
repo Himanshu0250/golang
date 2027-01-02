@@ -18,3 +18,9 @@ func main() {
       wg.done()
 }(mych, wg)
 
+go func(ch chan int, wg *sync.WaitGroup) {
+	fmt.Println(<-mych)
+	wg.done()
+}(mych, wg)
+
+
