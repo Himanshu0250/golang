@@ -1,4 +1,4 @@
-package mutexandwaitgroups
+package main
 
 import (
 	"fmt"
@@ -8,24 +8,42 @@ import (
 func main() {
 	fmt.Println("Race condition - LearnCodeonline.in")
 
-	wg := sync.WaitGroup{}
+	wg := &sync.WaitGroup{}
+	mut := &sync.RWMutex{}
+
 	var score = []int{0}
 
 	wg.Add(3)
-	go func(wg *sync.WaitGroup) {
+	go func(wg *sync.WaitGroup, m *sync.RWMutex) {
 		fmt.Println("One R")
+		mut.Lock()
 		score = append(score, 1)
+		mut.Unlock()
 		wg.Done()
-	}(wg)
-	go func(wg *sync.WaitGroup) {
-		fmt.Println("two R")
+	}(wg, mut)
+	//wg.Add(1)
+	go func(wg *sync.WaitGroup, m *sync.RWMutex) {
+		fmt.Println("Two R")
+		mut.Lock()
 		score = append(score, 2)
+		mut.Unlock()
 		wg.Done()
-	}(wg)
-
-	go func(wg *sync.WaitGroup) {
-		fmt.Println("three R")
+	}(wg, mut)
+	go func(wg *sync.WaitGroup, m *sync.RWMutex) {
+		fmt.Println("Three R")
+		mut.Lock()
 		score = append(score, 3)
+		mut.Unlock()
 		wg.Done()
-	}(wg)
+	}(wg, mut)
+	go func(wg *sync.WaitGroup, m *sync.RWMutex) {
+		fmt.Println("Three R")
+		mut.RLock()
+		fmt.Println(score)
+		mut.RUnlock()
+		wg.Done()
+	}(wg, mut)
+
+	wg.Wait()
+	fmt.Println(score)
 }
