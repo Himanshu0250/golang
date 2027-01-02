@@ -1,26 +1,38 @@
-package channels
+package main
 
-import "fmt"
+import (
+	"fmt"
+	"sync"
+)
 
 func main() {
-	fmt.Println("Channels - LearnCodeonline.in")
-	mych := make(chan int)
+	fmt.Println("Channels in golang-  LearnCodeOnline.in")
+
+	myCh := make(chan int, 2)
 	wg := &sync.WaitGroup{}
 
+	// fmt.Println(<-myCh)
+	// myCh <- 5
+	wg.Add(2)
+	// R ONLY
+	go func(ch <-chan int, wg *sync.WaitGroup) {
 
+		val, isChanelOpen := <-myCh
 
+		fmt.Println(isChanelOpen)
+		fmt.Println(val)
 
-	// mych <- 5
-	// fmt.Println(<-mych)
+		//fmt.Println(<-myCh)
 
-	go func(ch chan int, wg *sync.WaitGroup) {
-    
-      wg.done()
-}(mych, wg)
+		wg.Done()
+	}(myCh, wg)
+	// send ONLY
+	go func(ch chan<- int, wg *sync.WaitGroup) {
+		myCh <- 0
+		close(myCh)
+		// myCh <- 6
+		wg.Done()
+	}(myCh, wg)
 
-go func(ch chan int, wg *sync.WaitGroup) {
-	fmt.Println(<-mych)
-	wg.done()
-}(mych, wg)
-
-
+	wg.Wait()
+}
