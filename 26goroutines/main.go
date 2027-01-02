@@ -3,7 +3,8 @@ package goroutines
 import "fmt"
 
 func main() {
-	greeter("hello")
+	go greeter("hello")
+	greeter("world")
 }
 
 func greeter(s string) {
